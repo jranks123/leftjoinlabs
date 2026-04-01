@@ -3,145 +3,156 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Left Join Labs – IT Consulting & App Development</title>
+  <title>Left Join Labs — Data Consultancy & Software Studio</title>
+  <meta name="description" content="Left Join Labs is a data consultancy and software studio. We help organisations make better decisions with their data and build the tools to act on them." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- Navigation -->
+  <!-- Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#" class="logo">Left Join Labs</a>
-      <nav>
-        <a href="#services">Services</a>
+      <a href="#" class="logo"><span class="logo-symbol">{&#x22C8;}</span> Left Join Labs</a>
+      <nav class="nav" id="nav">
+        <a href="#what-we-do">What We Do</a>
+        <a href="#built-by-us">Built By Us</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </div>
   </header>
 
   <!-- Hero -->
   <section class="hero">
-    <div class="container hero-content">
-      <h1>Technology that <span class="accent">joins the dots</span></h1>
+    <div class="container">
+      <p class="hero-label">Data consultancy & software studio</p>
+      <h1>Data that delivers.</h1>
       <p class="hero-sub">
-        We help businesses solve hard problems through expert IT consulting
-        and purpose-built software.
+        We help organisations make better decisions with their data&nbsp;&mdash;
+        and build the tools to act on them.
       </p>
-      <a href="#services" class="btn btn-primary">See What We Do</a>
-      <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      <a href="#contact" class="btn btn-primary">Get in touch</a>
     </div>
   </section>
 
-  <!-- Services -->
-  <section class="services" id="services">
+  <!-- What We Do -->
+  <section class="services" id="what-we-do">
     <div class="container">
-      <h2 class="section-title">Our Services</h2>
-      <p class="section-sub">
-        From strategy to shipping, we cover the full technology lifecycle.
-      </p>
+      <h2 class="section-title">What we do</h2>
 
-      <div class="cards">
-
-        <!-- IT Consulting -->
-        <div class="card">
-          <div class="card-icon">&#128187;</div>
-          <h3>IT Consulting</h3>
+      <div class="service-grid">
+        <div class="service-block">
+          <span class="service-number">01</span>
+          <h3>Data Consultancy</h3>
           <p>
-            Navigating modern technology can be complex. We provide clear,
-            actionable guidance to help you make the right decisions – whether
-            you are modernising legacy infrastructure, selecting cloud
-            providers, improving security posture, or planning a digital
-            transformation roadmap.
+            We help you understand what you have, find what's missing, and build
+            the pipelines and practices to make data useful across your organisation.
           </p>
-          <ul class="service-list">
-            <li>Cloud architecture &amp; migration</li>
-            <li>Infrastructure &amp; DevOps strategy</li>
-            <li>Security &amp; compliance reviews</li>
-            <li>Technology roadmap planning</li>
-            <li>Vendor selection &amp; procurement advice</li>
-          </ul>
+          <div class="tags">
+            <span class="tag">Data strategy</span>
+            <span class="tag">Analytics</span>
+            <span class="tag">Pipelines</span>
+            <span class="tag">Dashboards</span>
+            <span class="tag">Data modelling</span>
+          </div>
         </div>
 
-        <!-- App Building -->
-        <div class="card">
-          <div class="card-icon">&#128640;</div>
+        <div class="service-block">
+          <span class="service-number">02</span>
           <h3>App Building</h3>
           <p>
-            Great software starts with understanding your users. We design
-            and build web and mobile applications from the ground up – clean
-            code, thoughtful UX, and reliable deployment pipelines so your
-            product ships fast and scales further.
+            From concept to production&nbsp;&mdash; we design and build web and mobile
+            applications that solve real problems.
           </p>
-          <ul class="service-list">
-            <li>Web &amp; mobile application development</li>
-            <li>API design &amp; backend engineering</li>
-            <li>UI/UX design &amp; prototyping</li>
-            <li>CI/CD pipelines &amp; cloud deployment</li>
-            <li>Ongoing maintenance &amp; support</li>
-          </ul>
+          <div class="tags">
+            <span class="tag">Web apps</span>
+            <span class="tag">Mobile</span>
+            <span class="tag">APIs</span>
+            <span class="tag">UI/UX</span>
+            <span class="tag">Cloud deployment</span>
+          </div>
         </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- Built By Us -->
+  <section class="built-by-us" id="built-by-us">
+    <div class="container">
+      <h2 class="section-title">Built by us</h2>
+
+      <div class="product-card">
+        <div class="product-info">
+          <h3>FriendKeeper</h3>
+          <p>
+            An app that helps you stay in touch with the people who matter.
+            Set reminders, track when you last caught up, and never let a
+            friendship fade.
+          </p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- About -->
   <section class="about" id="about">
-    <div class="container about-inner">
-      <div class="about-text">
-        <h2>About Left Join Labs</h2>
+    <div class="container">
+      <h2 class="section-title">About</h2>
+
+      <div class="about-content">
         <p>
-          Left Join Labs is a boutique technology studio focused on doing one
-          thing well: connecting the right technology to the right problem.
-          We work closely with startups, scale-ups, and established businesses
-          to deliver solutions that are practical, maintainable, and built for
-          the long term.
+          Left Join Labs is a one-person studio founded on the belief that small,
+          focused teams deliver better technology. The name comes from SQL&nbsp;&mdash;
+          a left join keeps every row from the primary table, even when there's no
+          match. We think that's a good way to work: thorough, inclusive, nothing
+          dropped.
         </p>
-        <p>
-          Whether you need a trusted advisor in the boardroom or an extra pair
-          of hands in the codebase, we bring the expertise and care your
-          project deserves.
+        <p class="about-credentials">
+          Founded by a former Director of Data at MyTutor and Senior Product
+          Manager at The Guardian. Left Join Labs has delivered data consultancy
+          for Zoopla.
         </p>
-      </div>
-      <div class="about-stats">
-        <div class="stat">
-          <span class="stat-number">10+</span>
-          <span class="stat-label">Years of experience</span>
-        </div>
-        <div class="stat">
-          <span class="stat-number">50+</span>
-          <span class="stat-label">Projects delivered</span>
-        </div>
-        <div class="stat">
-          <span class="stat-number">100%</span>
-          <span class="stat-label">Client satisfaction</span>
-        </div>
       </div>
     </div>
   </section>
 
   <!-- Contact -->
   <section class="contact" id="contact">
-    <div class="container contact-inner">
-      <h2>Ready to get started?</h2>
-      <p>
-        Tell us about your project and we will get back to you within one
-        business day.
-      </p>
-      <a href="mailto:hello@leftjoinlabs.com" class="btn btn-primary btn-large">
-        hello@leftjoinlabs.com
-      </a>
+    <div class="container">
+      <h2 class="section-title">Let's talk.</h2>
+      <p class="contact-sub">Got a data problem or an app idea? Tell us about it.</p>
+      <a href="mailto:leftjoinlabs@gmail.com" class="contact-email">leftjoinlabs@gmail.com</a>
     </div>
   </section>
 
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span class="logo">Left Join Labs</span>
-      <span class="footer-copy">&copy; 2026 Left Join Labs. All rights reserved.</span>
+      <span class="footer-logo"><span class="logo-symbol">{&#x22C8;}</span> Left Join Labs</span>
+      <span class="footer-copy">&copy; 2026 Left Join Labs</span>
     </div>
   </footer>
+
+  <script>
+    const toggle = document.getElementById('nav-toggle');
+    const nav = document.getElementById('nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      toggle.classList.toggle('active');
+    });
+    // Close nav when a link is clicked
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        toggle.classList.remove('active');
+      });
+    });
+  </script>
 
 </body>
 </html>
